@@ -15,6 +15,7 @@ class Rule(TypedDict, total=False):
     exclude_pattern: str
     good_lines: Sequence[str]
     include_only: AbstractSet[str]
+    include_something
     pattern: str
 
 
@@ -24,6 +25,7 @@ class RuleList:
     def __init__(
         self,
         langs: Sequence[str],
+        do some changes 
         rules: Sequence[Rule],
         exclude_files_in: Optional[str] = None,
     ) -> None:
